@@ -237,7 +237,7 @@ This project is open source and available under the MIT License.
 
 ## Author
 
-Vandita Byaa ([GitHub](https://github.com/vanditabyaa09))
+Vanditabyaa ([GitHub](https://github.com/vanditabyaa09))
 
 ## Support
 
